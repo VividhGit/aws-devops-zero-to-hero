@@ -1,7 +1,8 @@
 # Base image
 FROM python:3.8
 
-# Set the working directory inside the container
+# Set the working directory inside the container 
+# hello there
 WORKDIR /app
 
 # Copy the requirements file
